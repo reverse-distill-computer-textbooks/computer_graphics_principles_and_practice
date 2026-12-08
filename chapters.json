@@ -1,0 +1,207 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "How to use this guide",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Introduction to 2D Graphics Using WPF",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · An Ancient Renderer Made Modern",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · A 2D Graphics Test Bed",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · An Introduction to Human Visual Perception",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Introduction to Fixed-Function 3D Graphics and Hierarchical Modeling",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Essential Mathematics and the Geometry of 2-Space and 3-Space",
+    "part": "Geometry and cameras"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · A Simple Way to Describe Shape in 2D and 3D",
+    "part": "Geometry and cameras"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Functions on Meshes",
+    "part": "Geometry and cameras"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Transformations in Two Dimensions",
+    "part": "Geometry and cameras"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Transformations in Three Dimensions",
+    "part": "Geometry and cameras"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · A 2D and 3D Transformation Library for Graphics",
+    "part": "Geometry and cameras"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Camera Specifications and Transformations",
+    "part": "Geometry and cameras"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Standard Approximations and Representations",
+    "part": "Geometry and cameras"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Ray Casting and Rasterization",
+    "part": "Rendering pipelines"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Survey of Real-Time 3D Graphics Platforms",
+    "part": "Rendering pipelines"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Image Representation and Manipulation",
+    "part": "Images and interaction"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Images and Signal Processing",
+    "part": "Images and interaction"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Enlarging and Shrinking Images",
+    "part": "Images and interaction"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Textures and Texture Mapping",
+    "part": "Images and interaction"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Interaction Techniques",
+    "part": "Images and interaction"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Splines and Subdivision Curves",
+    "part": "Modeling"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Splines and Subdivision Surfaces",
+    "part": "Modeling"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24 · Implicit Representations of Shape",
+    "part": "Modeling"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25 · Meshes",
+    "part": "Modeling"
+  },
+  {
+    "file": "chapters/26.md",
+    "title": "26 · Light",
+    "part": "Light and rendering"
+  },
+  {
+    "file": "chapters/27.md",
+    "title": "27 · Materials and Scattering",
+    "part": "Light and rendering"
+  },
+  {
+    "file": "chapters/28.md",
+    "title": "28 · Color",
+    "part": "Light and rendering"
+  },
+  {
+    "file": "chapters/29.md",
+    "title": "29 · Light Transport",
+    "part": "Light and rendering"
+  },
+  {
+    "file": "chapters/30.md",
+    "title": "30 · Probability and Monte Carlo Integration",
+    "part": "Light and rendering"
+  },
+  {
+    "file": "chapters/31.md",
+    "title": "31 · Computing Solutions to the Rendering Equation: Theoretical Approaches",
+    "part": "Light and rendering"
+  },
+  {
+    "file": "chapters/32.md",
+    "title": "32 · Rendering in Practice",
+    "part": "Light and rendering"
+  },
+  {
+    "file": "chapters/33.md",
+    "title": "33 · Shaders",
+    "part": "Techniques and systems"
+  },
+  {
+    "file": "chapters/34.md",
+    "title": "34 · Expressive Rendering",
+    "part": "Techniques and systems"
+  },
+  {
+    "file": "chapters/35.md",
+    "title": "35 · Motion",
+    "part": "Techniques and systems"
+  },
+  {
+    "file": "chapters/36.md",
+    "title": "36 · Visibility Determination",
+    "part": "Techniques and systems"
+  },
+  {
+    "file": "chapters/37.md",
+    "title": "37 · Spatial Data Structures",
+    "part": "Techniques and systems"
+  },
+  {
+    "file": "chapters/38.md",
+    "title": "38 · Modern Graphics Hardware",
+    "part": "Techniques and systems"
+  },
+  {
+    "file": "chapters/lab-raster.md",
+    "title": "Lab: One owner per sample",
+    "part": "Runnable labs"
+  },
+  {
+    "file": "chapters/lab-slabs.md",
+    "title": "Lab: Clip a ray against a box",
+    "part": "Runnable labs"
+  }
+]

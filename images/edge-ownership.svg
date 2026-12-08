@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="335" viewBox="0 0 640 335" role="img" aria-labelledby="title desc">
+<title id="title">Shared-edge ownership</title>
+<desc id="desc">Two colored triangles form a rectangle. The ascending diagonal belongs to the lower-right triangle, and top and right boundaries are excluded. The diagram uses a y-up sample grid.</desc>
+<rect width="640" height="335" rx="18" fill="#f5f7fa"/>
+<path d="M95 252V77H387Z" fill="#e2d7f5"/>
+<path d="M95 252H387V77Z" fill="#b9e4dc"/>
+<path d="M95 252H387 M95 252V77" stroke="#243850" stroke-width="3"/>
+<path d="M95 77H387V252" fill="none" stroke="#243850" stroke-width="3" stroke-dasharray="8 7"/>
+<path d="M95 252L387 77" stroke="#08766b" stroke-width="3"/>
+<g fill="#08766b" stroke="#fff" stroke-width="2"><circle cx="168" cy="208.25" r="6"/><circle cx="241" cy="164.5" r="6"/><circle cx="314" cy="120.75" r="6"/></g>
+<path d="M48 269V211M48 269H81M48 211l-5 8m5-8l5 8M81 269l-8-5m8 5l-8 5" fill="none" stroke="#243850" stroke-width="2"/>
+<g fill="#243850" font-family="system-ui, sans-serif" font-size="16">
+<text x="102" y="43" font-weight="bold" font-size="21">Half-open coverage on a y-up grid</text>
+<text x="124" y="117">Upper-left</text><text x="249" y="220">Lower-right</text>
+<text x="414" y="135">Dashed: boundary excluded</text><text x="414" y="170" fill="#08766b">● Lower-right owns the tie</text>
+<text x="414" y="204">Solid outer edges included</text><text x="87" y="281">x</text><text x="41" y="202">y</text>
+</g></svg>
